@@ -1,0 +1,74 @@
+[
+  {
+    "questionNumber": 1,
+    "questionText": "Welches Bauteil zeigt die Geschwindigkeit an?",
+    "path": [
+      "Fahrzeugteile"
+    ],
+    "classes": [
+      1
+    ],
+    "correctAnswers": [
+      "Tachometer"
+    ],
+    "wrongAnswers": [
+      "Tankanzeige",
+      "Kupplung",
+      "Scheibenwischer"
+    ]
+  },
+  {
+    "questionNumber": 2,
+    "questionText": "Womit lässt sich Regen von der Windschutzscheibe entfernen?",
+    "path": [
+      "Fahrzeugteile"
+    ],
+    "classes": [
+      1
+    ],
+    "correctAnswers": [
+      "Scheibenwischer"
+    ],
+    "wrongAnswers": [
+      "Blinker",
+      "Schalthebel",
+      "Tachometer"
+    ]
+  },
+  {
+    "questionNumber": 3,
+    "questionText": "Was bezeichnet eine Kreuzung?",
+    "path": [
+      "Verkehrsbegriffe"
+    ],
+    "classes": [
+      1
+    ],
+    "correctAnswers": [
+      "Eine Stelle, an der sich Straßen kreuzen"
+    ],
+    "wrongAnswers": [
+      "Ein Fahrzeugteil",
+      "Eine Tankanzeige",
+      "Eine Fahrprüfung"
+    ]
+  },
+  {
+    "questionNumber": 4,
+    "questionText": "Welches Wort bezeichnet einen Ort zum Abstellen von Fahrzeugen?",
+    "path": [
+      "Verkehrsbegriffe"
+    ],
+    "classes": [
+      1
+    ],
+    "correctAnswers": [
+      "Parkplatz"
+    ],
+    "wrongAnswers": [
+      "Lenkrad",
+      "Bremspedal",
+      "Rückspiegel"
+    ]
+  }
+]

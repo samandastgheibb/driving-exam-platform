@@ -1,0 +1,12 @@
+*.db*
+*.user
+
+
+bin/
+obj/
+.vs/
+*.sqlite*
+*.pfx
+.env*
+appsettings.*.json
+questions.json
